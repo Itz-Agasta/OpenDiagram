@@ -13,7 +13,7 @@
   "dependencies": {
     "@ai-sdk/react": "catalog:",
     "@openrouter/ai-sdk-provider": "catalog:",
-    "@radix-ui/react-presence": "^1.1.6",
+    "@radix-ui/react-presence": "^1.1.15",
     "ai": "catalog:",
     "class-variance-authority": "catalog:",
     "cnfast": "^0.2.0",
@@ -29,7 +29,7 @@
     "remark": "catalog:",
     "remark-gfm": "catalog:",
     "remark-rehype": "catalog:",
-    "unist-util-visit": "^5.1.0",
+    "unist-util-visit": "^5.2.0",
     "zod": "catalog:"
   },
   "devDependencies": {
@@ -40,7 +40,7 @@
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "oxlint": "latest",
-    "postcss": "^8.5.15",
+    "postcss": "^8.5.35",
     "tailwindcss": "catalog:",
     "typescript": "catalog:"
   }
